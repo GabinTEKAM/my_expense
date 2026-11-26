@@ -37,9 +37,10 @@ button.s{background:none;border:1px solid var(--ln);color:var(--tx);border-radiu
 .sc{overflow-x:auto}svg{display:block;height:auto}.lg{font-size:12px;color:var(--mu);margin-top:4px}
 .meter{height:6px;border-radius:3px;background:var(--ln);margin-top:6px}.meter i{display:block;height:100%;border-radius:3px;background:var(--bad)}
 .mh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;width:100%;gap:4px 10px;background:none;border:0;color:var(--tx);font:inherit;padding:2px 0;cursor:pointer;text-align:left}.acts{display:flex;gap:4px;justify-content:flex-end;flex-wrap:wrap;margin-top:4px}.acts .s{margin-top:0}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ac);color:var(--ac2);padding:6px 10px;border-radius:8px;font-size:13px;display:none;max-width:260px}
 #toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ac);color:var(--ac2);padding:8px 14px;border-radius:8px;display:none;z-index:9}
 </style></head><body>
-<main id="app"></main><nav id="nav"></nav><div id="toast" role="status"></div>
+<main id="app"></main><nav id="nav"></nav><div id="toast" role="status"></div><div id="tip" role="status"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script>
 <script src="config.js"></script>
 <script>
@@ -59,7 +60,7 @@ const sum=f=>S.tx.filter(f).reduce((a,t)=>a+t.amt,0),r2=n=>Math.round(n*100)/100
 const realIn=t=>t.type=="Income"&&!T_IN.includes(t.cat),realEx=t=>t.type=="Expense"&&!T_OUT.includes(t.cat);
 const P=t=>(yr=="all"||t.date.slice(0,4)==yr)&&(mo=="all"||t.date.slice(5,7)==mo),Yf=t=>yr=="all"||t.date.slice(0,4)==yr;
 const sp=f=>sum(t=>P(t)&&f(t)),mon=()=>[...new Set(S.tx.filter(Yf).map(t=>t.date.slice(0,7)))].sort().slice(-24),ml=m=>m.slice(5)+"/"+m.slice(2,4);
-const per=f=>mon().map(m=>sum(t=>t.date.slice(0,7)==m&&f(t)));
+const per=f=>mon().map(m=>sum(t=>t.date.slice(0,7)==m&&f(t))),cumY=f=>mon().map(m=>r2(sum(t=>f(t)&&t.date.slice(0,4)==m.slice(0,4)&&t.date.slice(0,7)<=m)));
 function mvBal(){const a=S.tx.filter(t=>t.date>S.set.mvd);return S.set.mvo+a.filter(t=>t.type=="Income"&&t.sub=="Meal vouchers").reduce((s,t)=>s+t.amt,0)-a.filter(t=>t.type=="Expense").reduce((s,t)=>s+(t.mv||0),0)}
 const glob=()=>S.set.go+sum(t=>t.type=="Income")-sum(t=>t.type=="Expense");
 function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",2200)}
@@ -81,8 +82,8 @@ let st;function save(ch){if(sb){cloud(ch).catch(e=>toast("Could not save: "+(e.m
 function ch(title,B,Ln,stack,labels){const L=labels||mon().map(ml);if(!L.length)return card(title,'<div class="mu">No data for this period.</div>');
  const all=[...B,...Ln].flatMap(s=>s[2]).filter(v=>v!=null),mx=Math.max(1,...all),mn=Math.min(0,...all),H=120,w=Math.max(320,L.length*(stack?18:B.length*13+14)+20),gw=(w-20)/L.length,n=stack?1:Math.max(1,B.length),bw=Math.min(16,(gw-6)/n),sy=v=>8+(mx-v)/(mx-mn)*H,z=sy(0);
  let s=`<svg viewBox="0 0 ${w} ${H+30}" width="${w}" role="img" aria-label="${esc(title)}"><line x1="10" x2="${w-10}" y1="${z}" y2="${z}" stroke="var(--ln)"/>`;
- B.forEach((b,i)=>b[2].forEach((v,j)=>{const x=10+j*gw+(gw-bw*n)/2+(stack?0:i*bw),y=sy(v);s+=`<rect x="${x}" y="${Math.min(y,z)}" width="${bw}" height="${Math.abs(y-z)}" rx="2" fill="${b[1]}"/>`}));
- Ln.forEach(l=>{let d="",g=true;l[2].forEach((v,j)=>{if(v==null){g=true;return}d+=(g?"M":"L")+(10+j*gw+gw/2)+" "+sy(v);g=false});s+=`<path d="${d}" fill="none" stroke="${l[1]}" stroke-width="2.5"/>`});
+ B.forEach((b,i)=>b[2].forEach((v,j)=>{const x=10+j*gw+(gw-bw*n)/2+(stack?0:i*bw),y=sy(v);s+=`<rect x="${x}" y="${Math.min(y,z)}" width="${bw}" height="${Math.abs(y-z)}" rx="2" fill="${b[1]}" stroke="transparent" stroke-width="4" data-t="${esc(b[0]+" · "+L[j]+": "+fm(v))}" style="cursor:pointer"><title>${esc(b[0]+" · "+L[j]+": "+fm(v))}</title></rect>`}));
+ Ln.forEach(l=>{let d="",g=true;l[2].forEach((v,j)=>{if(v==null){g=true;return}d+=(g?"M":"L")+(10+j*gw+gw/2)+" "+sy(v);g=false});s+=`<path d="${d}" fill="none" stroke="${l[1]}" stroke-width="2.5"/>`;l[2].forEach((v,j)=>{if(v!=null){const tx=esc(l[0]+" · "+L[j]+": "+fm(v));s+=`<circle cx="${10+j*gw+gw/2}" cy="${sy(v)}" r="3.5" fill="${l[1]}" stroke="transparent" stroke-width="10" data-t="${tx}" style="cursor:pointer"><title>${tx}</title></circle>`}})});
  L.forEach((t,j)=>s+=`<text x="${10+j*gw+gw/2}" y="${H+24}" font-size="9" text-anchor="middle" fill="var(--mu)">${t}</text>`);
  return card(title,`<div class="sc">${s}</svg></div><div class="lg">${[...B,...Ln].map(b=>`<span style="color:${b[1]}">●</span> ${esc(b[0])}`).join(" &nbsp; ")}</div>`)}
 const card=(t,b)=>`<div class="card"><h2>${t}</h2>${b}</div>`;
@@ -110,7 +111,7 @@ function spd(){const re=sp(realEx),pe=per(realEx),d=pe.map((v,i)=>i?v-pe[i-1]:0)
  return`<div class="grid g2">${card("Real expenses by category",rk(by(realEx,"cat"),"var(--bad)",re))}${card("Top 10 subcategories",rk(by(realEx,"sub").slice(0,10),"var(--bad)",re))}${ch("Real expenses by month, year over year",[],yoy(realEx),false,MN)}${ch("Month-over-month change",[["Increase","var(--bad)",d.map(v=>Math.max(v,0))],["Decrease","var(--ok)",d.map(v=>Math.min(v,0))]],[],true)}</div>`}
 function cf(){const A=t=>t.type=="Income",O=t=>t.type=="Expense",ti=t=>T_IN.includes(t.cat),to=t=>T_OUT.includes(t.cat),s=c=>t=>t.sub==c,c=x=>t=>t.cat==x,ci=per(A),co=per(O);
  return`<div class="grid g4">${k("Total cash in",fm(sp(A)),"pos")}${k("Total cash out",fm(sp(O)),"neg")}${k("Transfers in",fm(sp(ti)))}${k("Transfers out",fm(sp(to)))}${k("Net savings",fm(sp(c("Savings & Investments"))-sp(c("Saving Withdrawal"))))}</div>
-<div class="grid g2">${ch("Cash in vs cash out, with net cash flow",[["Cash in","var(--ok)",ci],["Cash out","var(--bad)",co]],[["Net cash flow","var(--tx)",ci.map((v,i)=>v-co[i])]])}${ch("Real income vs transfers in",[["Real income","var(--ok)",per(realIn)],["Transfers in","var(--b2)",per(ti)]],[])}${ch("Savings deposits vs withdrawals",[["Deposits","var(--b2)",per(c("Savings & Investments"))],["Withdrawals","var(--mv)",per(c("Saving Withdrawal"))]],[])}${ch("Money lent vs loan returns",[["Money lent","var(--b2)",per(s("Money Lent"))],["Loan returns","var(--ok)",per(s("Loan return"))]],[])}${ch("Money borrowed vs paid back",[["Borrowed","var(--ok)",per(s("Money Borrowed"))],["Paid back","var(--b2)",per(s("Money Paid Back"))]],[])}${ch("Tontine paid vs received",[["Paid","var(--b2)",per(s("Tontine paid"))],["Received","var(--ok)",per(s("Tontine received"))]],[])}</div>`}
+<div class="grid g2">${ch("Cash in vs cash out, with net cash flow",[["Cash in","var(--ok)",ci],["Cash out","var(--bad)",co]],[["Net cash flow","var(--tx)",ci.map((v,i)=>v-co[i])]])}${ch("Real income vs transfers in",[["Real income","var(--ok)",per(realIn)],["Transfers in","var(--b2)",per(ti)]],[])}${ch("Savings deposits vs withdrawals",[["Deposits","var(--b2)",per(c("Savings & Investments"))],["Withdrawals","var(--mv)",per(c("Saving Withdrawal"))]],[])}${ch("Money lent vs loan returns",[["Money lent","var(--b2)",per(s("Money Lent"))],["Loan returns","var(--ok)",per(s("Loan return"))]],[])}${ch("Money borrowed vs paid back",[["Borrowed","var(--ok)",per(s("Money Borrowed"))],["Paid back","var(--b2)",per(s("Money Paid Back"))]],[])}${ch("Tontine paid vs received (cumulative per year)",[["Paid","var(--b2)",cumY(s("Tontine paid"))],["Received","var(--ok)",cumY(s("Tontine received"))]],[])}</div>`}
 function fg(){const F=t=>realEx(t)&&t.cat=="Food",G=t=>realEx(t)&&MVC.includes(t.cat),vt=S.tx.filter(t=>P(t)&&G(t)),v=vt.reduce((a,t)=>a+(t.mv||0),0),tot=vt.reduce((a,t)=>a+t.amt,0);
  return`<div class="grid g4">${k("Food & gifts spent",fm(tot),"neg")}${k("Paid with vouchers",fm(v),"",tot?(v/tot*100).toFixed(0)+"% of total":"")}${k("Paid with real money",fm(tot-v),"neg")}</div>
 <div class="grid g2">${ch("Food by month, year over year",[],yoy(F),false,MN)}${card("Food by subcategory",rk(by(F,"sub"),"var(--bad)",sp(F)))}${card("Gifts and donations breakdown",rk(by(t=>realEx(t)&&(t.cat=="Gifts"||t.cat=="Donations & Help"),"sub"),"var(--bad)"))}${ch("Dating and girlfriend by month",[["Dating","var(--bad)",per(t=>realEx(t)&&t.sub=="Dating")],["GirlFriend","var(--mv)",per(t=>realEx(t)&&t.sub=="GirlFriend")]],[])}</div>`}
@@ -136,12 +137,17 @@ function bindAdd(){const e=S.tx.find(t=>t.id==editId),u=!e&&S.tx.find(t=>t.id==d
   save({put:[nt]});if(view=="list"){openM&&openM.add(nt.date.slice(0,7));render()}else pv()}}
 /* history */
 let openM=null;const MNF=["January","February","March","April","May","June","July","August","September","October","November","December"],mlab=k=>MNF[+k.slice(5)-1]+" "+k.slice(0,4);
-function list(){const q=filt.toLowerCase(),L=S.tx.filter(t=>!q||(t.cat+t.sub+t.note+t.date).toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));
+function list(){const terms=filt.toLowerCase().split(/\s+/).filter(Boolean),hay=t=>[t.cat,t.sub,t.note,t.date,mlab(t.date.slice(0,7)),t.type,t.amt.toFixed(2),t.amt.toFixed(2).replace(".",",")].join(" ").toLowerCase(),
+ L=S.tx.filter(t=>terms.every(w=>hay(t).includes(w))).sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));
+ const sm=a=>{const i=a.filter(t=>t.type=="Income").reduce((x,t)=>x+t.amt,0),o=a.filter(t=>t.type=="Expense").reduce((x,t)=>x+t.amt,0);return{i,o,n:i-o}};
  const g={};L.forEach(t=>(g[t.date.slice(0,7)]=g[t.date.slice(0,7)]||[]).push(t));const ks=Object.keys(g).sort().reverse();if(openM==null)openM=new Set(ks.slice(0,1));
  const row=t=>`<div class="row"><div><b>${esc(t.sub)}</b>${t.mv?`<span class="tag">vouchers ${fm(t.mv)} · cash ${fm(t.amt-t.mv)}</span>`:""}<div class="mu">${esc(t.date)} · ${esc(t.cat)}${t.note?" · "+esc(t.note):""}</div></div><div style="text-align:right"><b class="${t.type=="Income"?"pos":"neg"}">${t.type=="Income"?"+":"−"}${fm(t.amt)}</b><div class="acts"><button class="s" data-e="${esc(t.id)}">Edit</button><button class="s" data-c="${esc(t.id)}">Duplicate</button><button class="s" data-x="${esc(t.id)}">Delete</button></div></div></div>`;
- return`<div class="top"><h1>History</h1><input id="q" placeholder="Search" value="${esc(filt)}" style="width:200px"></div>`+(ks.length?ks.map(k=>{const a=g[k],inc=a.filter(realIn).reduce((x,t)=>x+t.amt,0),ex=a.filter(realEx).reduce((x,t)=>x+t.amt,0),o=q||openM.has(k);
-  return`<div class="card" style="margin-bottom:10px"><button class="mh" data-m="${k}" aria-expanded="${o?"true":"false"}" title="Real income and real expenses (transfers excluded)"><b>${mlab(k)}</b><span class="mu">${a.length} entries · income <span class="pos">+${fm(inc)}</span> · expenses <span class="neg">−${fm(ex)}</span></span><span aria-hidden="true">${o?"▾":"▸"}</span></button>${o?a.map(row).join(""):""}</div>`}).join(""):'<div class="card mu">Nothing here yet.</div>')}
+ const T=sm(L);
+ return`<div class="top"><h1>History</h1><div style="display:flex;gap:6px;align-items:center"><input id="q" placeholder="Search" value="${esc(filt)}" style="width:180px"><button class="s" id="qc" style="margin-top:0" ${filt?"":"hidden"}>Clear all</button></div></div>
+<div class="card" style="margin-bottom:10px"><div class="mu">${terms.length?"Search results":"All entries"} · ${L.length} entries</div><div style="display:flex;gap:16px;flex-wrap:wrap"><span>In <b class="pos">+${fm(T.i)}</b></span><span>Out <b class="neg">−${fm(T.o)}</b></span><span>Net <b class="${T.n<0?"neg":"pos"}">${fm(T.n)}</b></span></div></div>`+(ks.length?ks.map(k=>{const a=g[k],m=sm(a),o=terms.length||openM.has(k);
+  return`<div class="card" style="margin-bottom:10px"><button class="mh" data-m="${k}" aria-expanded="${o?"true":"false"}" title="All entries shown for this month, transfers included"><b>${mlab(k)}</b><span class="mu">${a.length} entries · in <span class="pos">+${fm(m.i)}</span> · out <span class="neg">−${fm(m.o)}</span></span><span aria-hidden="true">${o?"▾":"▸"}</span></button>${o?a.map(row).join(""):""}</div>`}).join(""):'<div class="card mu">Nothing found.</div>')}
 function bindList(){$("#q").oninput=e=>{filt=e.target.value;const p=e.target.selectionStart;render();const q=$("#q");q.focus();q.setSelectionRange(p,p)};
+ $("#qc").onclick=()=>{filt="";render();$("#q").focus()};
  $("#app").onclick=e=>{const b=e.target.closest("[data-m],[data-e],[data-c],[data-x]");if(!b)return;const d=b.dataset;
   if(d.m){openM.has(d.m)?openM.delete(d.m):openM.add(d.m);render()}
   else if(d.e){editId=d.e;dupId=null;view="add";render()}
@@ -185,5 +191,7 @@ function authScr(){$("#app").innerHTML=`<div class="top"><h1>Pocketbook</h1></di
  const go=async up=>{const c={email:$("#em").value.trim(),password:$("#pw").value};if(!c.email||c.password.length<6)return $("#am").textContent="Enter an email and a password of 6+ characters.";
   const r=up?await sb.auth.signUp(c):await sb.auth.signInWithPassword(c);$("#am").textContent=r.error?r.error.message:up&&!r.data.session?"Account created. Check your email to confirm it, then sign in.":""};
  $("#si").onclick=()=>go(0);$("#su").onclick=()=>go(1)}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-t]"),t=$("#tip");if(!b||!b.dataset.t){t.style.display="none";return}
+ t.textContent=b.dataset.t;t.style.display="block";const w=t.offsetWidth;t.style.left=Math.max(8,Math.min(innerWidth-w-8,e.clientX-w/2))+"px";t.style.top=Math.max(8,e.clientY-t.offsetHeight-14)+"px";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",4000)});
 init();
 </script></body></html>
