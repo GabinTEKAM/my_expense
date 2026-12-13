@@ -18,3 +18,6 @@ Open the site, create an account, add a transaction with MealV_amount on Food, r
 
 ## Notes
 Free Supabase projects pause after a week of inactivity. Export a JSON backup regularly. Without `config.js`, the app falls back to browser storage.
+
+## XAF savings
+If the project was created before XAF support, run `supabase-xaf.sql` once in the SQL Editor (adds the `cur` and `xaf` columns). New projects get them from `supabase.sql`.

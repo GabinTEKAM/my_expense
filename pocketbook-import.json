@@ -1,0 +1,8884 @@
+{
+ "tx": [
+  {
+   "id": "sp8",
+   "date": "2025-10-03",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1800.0,
+   "mv": 0.0,
+   "note": "Salary"
+  },
+  {
+   "id": "sp9",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Cotisation Linda"
+  },
+  {
+   "id": "sp10",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent August 2025"
+  },
+  {
+   "id": "sp11",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 15.23,
+   "mv": 0.0,
+   "note": "Mama hortence"
+  },
+  {
+   "id": "sp12",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 30.6,
+   "mv": 0.0,
+   "note": "Maman"
+  },
+  {
+   "id": "sp13",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 505.0,
+   "mv": 0.0,
+   "note": "Prêt à Yolande"
+  },
+  {
+   "id": "sp14",
+   "date": "2025-10-04",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 36.54,
+   "mv": 0.0,
+   "note": "Loan return Mauricette"
+  },
+  {
+   "id": "sp15",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Father",
+   "amt": 36.54,
+   "mv": 0.0,
+   "note": "Papa"
+  },
+  {
+   "id": "sp16",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Anniversaire Patricia"
+  },
+  {
+   "id": "sp17",
+   "date": "2025-10-04",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 570.0,
+   "mv": 0.0,
+   "note": "Prêt à Yolande"
+  },
+  {
+   "id": "sp19",
+   "date": "2025-10-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 67.5,
+   "mv": 0.0,
+   "note": "Restau avec Raissa"
+  },
+  {
+   "id": "sp20",
+   "date": "2025-10-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 15.22,
+   "mv": 0.0,
+   "note": "Anguie Imprimante"
+  },
+  {
+   "id": "sp21",
+   "date": "2025-10-05",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 30.5,
+   "mv": 0.0,
+   "note": "Arsène voir bébé"
+  },
+  {
+   "id": "sp22",
+   "date": "2025-10-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.58,
+   "mv": 0.0,
+   "note": "Achats"
+  },
+  {
+   "id": "sp23",
+   "date": "2025-10-07",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Réparation bicicletta"
+  },
+  {
+   "id": "sp24",
+   "date": "2025-10-07",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 31.0,
+   "mv": 0.0,
+   "note": "Padua laurea Linda"
+  },
+  {
+   "id": "sp25",
+   "date": "2025-10-07",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 35.7,
+   "mv": 0.0,
+   "note": "TIM septembre"
+  },
+  {
+   "id": "sp26",
+   "date": "2025-10-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Kebab"
+  },
+  {
+   "id": "sp27",
+   "date": "2025-10-07",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Yolande fruits"
+  },
+  {
+   "id": "sp28",
+   "date": "2025-10-09",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Other_travel",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Laurea Linda"
+  },
+  {
+   "id": "sp29",
+   "date": "2025-10-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Food with D"
+  },
+  {
+   "id": "sp30",
+   "date": "2025-10-09",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Darina lait de toilette"
+  },
+  {
+   "id": "sp31",
+   "date": "2025-10-09",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Lait de toilette"
+  },
+  {
+   "id": "sp32",
+   "date": "2025-10-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 24.11,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp33",
+   "date": "2025-10-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 17.71,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp34",
+   "date": "2025-10-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 8.8,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp35",
+   "date": "2025-10-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "Aurevoir Darina"
+  },
+  {
+   "id": "sp36",
+   "date": "2025-10-15",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 24.0,
+   "mv": 0.0,
+   "note": "Accompagnement Darina"
+  },
+  {
+   "id": "sp37",
+   "date": "2025-10-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Pizza Divine"
+  },
+  {
+   "id": "sp38",
+   "date": "2025-10-18",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 90.0,
+   "mv": 0.0,
+   "note": "Partiel Yolande"
+  },
+  {
+   "id": "sp40",
+   "date": "2025-10-18",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Grenoble Milan Nov 9"
+  },
+  {
+   "id": "sp41",
+   "date": "2025-10-18",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Carta io viaggio Christ"
+  },
+  {
+   "id": "sp42",
+   "date": "2025-10-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 49.57,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp43",
+   "date": "2025-10-19",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp44",
+   "date": "2025-10-22",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp45",
+   "date": "2025-10-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 12.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp46",
+   "date": "2025-10-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 12.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp47",
+   "date": "2025-10-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Foods"
+  },
+  {
+   "id": "sp48",
+   "date": "2025-10-24",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp49",
+   "date": "2025-10-27",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 4.6,
+   "mv": 0.0,
+   "note": "Raïssa"
+  },
+  {
+   "id": "sp50",
+   "date": "2025-10-27",
+   "type": "Expense",
+   "cat": "Health",
+   "sub": "Pharmacy",
+   "amt": 9.6,
+   "mv": 0.0,
+   "note": "Curasept"
+  },
+  {
+   "id": "sp51",
+   "date": "2025-10-28",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 132.5,
+   "mv": 0.0,
+   "note": "Buoni pasto settembre (22)"
+  },
+  {
+   "id": "sp52",
+   "date": "2025-10-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Nourriture boulot"
+  },
+  {
+   "id": "sp53",
+   "date": "2025-10-27",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm 27/10"
+  },
+  {
+   "id": "sp54",
+   "date": "2025-10-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm 28/10"
+  },
+  {
+   "id": "sp55",
+   "date": "2025-10-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Restaurant boulot"
+  },
+  {
+   "id": "sp56",
+   "date": "2025-10-29",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 80.0,
+   "mv": 0.0,
+   "note": "Mocassini"
+  },
+  {
+   "id": "sp57",
+   "date": "2025-10-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.82,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp58",
+   "date": "2025-10-30",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp59",
+   "date": "2025-10-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Restau Exprivia"
+  },
+  {
+   "id": "sp60",
+   "date": "2025-10-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 1.55,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp61",
+   "date": "2025-10-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.6,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp62",
+   "date": "2025-10-31",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 1.8,
+   "mv": 0.0,
+   "note": "Utils"
+  },
+  {
+   "id": "sp63",
+   "date": "2025-10-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Money Borrowed",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Prêt de loic"
+  },
+  {
+   "id": "sp64",
+   "date": "2025-10-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Money Borrowed",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Prêt de Linda"
+  },
+  {
+   "id": "sp65",
+   "date": "2025-10-16",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Money Borrowed",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Prêt de Claire"
+  },
+  {
+   "id": "sp66",
+   "date": "2025-10-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Money Borrowed",
+   "amt": 65.0,
+   "mv": 0.0,
+   "note": "Prêt de Gaelle"
+  },
+  {
+   "id": "sp67",
+   "date": "2025-10-15",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 65.0,
+   "mv": 0.0,
+   "note": "Hbd Mek"
+  },
+  {
+   "id": "sp68",
+   "date": "2025-10-03",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 300.19,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp69",
+   "date": "2025-10-29",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Money Borrowed",
+   "amt": 110.0,
+   "mv": 0.0,
+   "note": "Prêt de Jefferson"
+  },
+  {
+   "id": "sp72",
+   "date": "2025-11-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp73",
+   "date": "2025-11-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1810.02,
+   "mv": 0.0,
+   "note": "October salary"
+  },
+  {
+   "id": "sp74",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent September"
+  },
+  {
+   "id": "sp75",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 37.0,
+   "mv": 0.0,
+   "note": "Electric"
+  },
+  {
+   "id": "sp76",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp77",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Paid Back",
+   "amt": 65.0,
+   "mv": 0.0,
+   "note": "Remboursement Gaelle"
+  },
+  {
+   "id": "sp78",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Other_Housing",
+   "amt": 140.0,
+   "mv": 0.0,
+   "note": "Manutenzione caldaia"
+  },
+  {
+   "id": "sp79",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Paid Back",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Remboursement Claire"
+  },
+  {
+   "id": "sp80",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Paid Back",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Remboursement Loic"
+  },
+  {
+   "id": "sp81",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Father",
+   "amt": 15.5,
+   "mv": 0.0,
+   "note": "Papa"
+  },
+  {
+   "id": "sp82",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 15.52,
+   "mv": 0.0,
+   "note": "Mom"
+  },
+  {
+   "id": "sp83",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Tontine 100"
+  },
+  {
+   "id": "sp84",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.56,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp85",
+   "date": "2025-11-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 15.52,
+   "mv": 0.0,
+   "note": "Pam"
+  },
+  {
+   "id": "sp86",
+   "date": "2025-11-06",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 41.5,
+   "mv": 0.0,
+   "note": "Multa"
+  },
+  {
+   "id": "sp87",
+   "date": "2025-11-06",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp88",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.37,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp89",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 140.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp90",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Taxes & Administrative",
+   "sub": "Local taxes",
+   "amt": 29.0,
+   "mv": 0.0,
+   "note": "Tassa rifiuti 2"
+  },
+  {
+   "id": "sp91",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Yoy"
+  },
+  {
+   "id": "sp92",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Raïssa prêt"
+  },
+  {
+   "id": "sp93",
+   "date": "2025-11-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 101.34,
+   "mv": 0.0,
+   "note": "Spese mensile"
+  },
+  {
+   "id": "sp94",
+   "date": "2025-11-08",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 6.6,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp95",
+   "date": "2025-11-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 16.2,
+   "mv": 16.2,
+   "note": "Food"
+  },
+  {
+   "id": "sp96",
+   "date": "2025-11-12",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 60.0,
+   "mv": 0.0,
+   "note": "Pantalon et chemise africaine"
+  },
+  {
+   "id": "sp97",
+   "date": "2025-11-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp98",
+   "date": "2025-11-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp99",
+   "date": "2025-11-13",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp100",
+   "date": "2025-11-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp101",
+   "date": "2025-11-13",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Crédit Darina"
+  },
+  {
+   "id": "sp102",
+   "date": "2025-11-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 700.0,
+   "mv": 0.0,
+   "note": "Partiel Yolande"
+  },
+  {
+   "id": "sp103",
+   "date": "2025-11-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Remboursement Raissa"
+  },
+  {
+   "id": "sp106",
+   "date": "2025-11-16",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 2.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp107",
+   "date": "2025-11-16",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 6.8,
+   "mv": 0.0,
+   "note": "Caritas"
+  },
+  {
+   "id": "sp108",
+   "date": "2025-11-16",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 19.0,
+   "mv": 0.0,
+   "note": "Complément habit"
+  },
+  {
+   "id": "sp109",
+   "date": "2025-11-17",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 461.0,
+   "mv": 0.0,
+   "note": "Elie: achats!"
+  },
+  {
+   "id": "sp110",
+   "date": "2025-11-17",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Leena"
+  },
+  {
+   "id": "sp111",
+   "date": "2025-11-17",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Chemise"
+  },
+  {
+   "id": "sp112",
+   "date": "2025-11-17",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Anguie montre"
+  },
+  {
+   "id": "sp113",
+   "date": "2025-11-18",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp114",
+   "date": "2025-11-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.09,
+   "mv": 0.0,
+   "note": "Eau"
+  },
+  {
+   "id": "sp115",
+   "date": "2025-11-18",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Imballaggio valigie"
+  },
+  {
+   "id": "sp116",
+   "date": "2025-11-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 28.92,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp117",
+   "date": "2025-11-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.13,
+   "mv": 0.0,
+   "note": "Supermarché"
+  },
+  {
+   "id": "sp118",
+   "date": "2025-11-20",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Pressing"
+  },
+  {
+   "id": "sp119",
+   "date": "2025-11-20",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp122",
+   "date": "2025-11-20",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 11.98,
+   "mv": 0.0,
+   "note": "Brosses chaussures"
+  },
+  {
+   "id": "sp123",
+   "date": "2025-11-21",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp124",
+   "date": "2025-11-21",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 16.05,
+   "mv": 0.0,
+   "note": "Transport modena"
+  },
+  {
+   "id": "sp125",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp126",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 16.05,
+   "mv": 0.0,
+   "note": "Retour mariage Dii"
+  },
+  {
+   "id": "sp128",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 1.2,
+   "mv": 0.0,
+   "note": "Seta bus modena"
+  },
+  {
+   "id": "sp129",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 17.22,
+   "mv": 0.0,
+   "note": "Déjeuner pre-mariage"
+  },
+  {
+   "id": "sp130",
+   "date": "2025-11-24",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 575.0,
+   "mv": 0.0,
+   "note": "Yolande remboursement final"
+  },
+  {
+   "id": "sp132",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 November"
+  },
+  {
+   "id": "sp133",
+   "date": "2025-11-24",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 140.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp134",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Education",
+   "sub": "Training",
+   "amt": 361.5,
+   "mv": 0.0,
+   "note": "POLITO FEES"
+  },
+  {
+   "id": "sp135",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.9,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp136",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 2.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp137",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp138",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 4.55,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp139",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp140",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 9.68,
+   "mv": 0.0,
+   "note": "Cash"
+  },
+  {
+   "id": "sp143",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 501.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp144",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 75.0,
+   "mv": 0.0,
+   "note": "Mariage Divine"
+  },
+  {
+   "id": "sp145",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Yolande greffes"
+  },
+  {
+   "id": "sp146",
+   "date": "2025-11-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.0,
+   "mv": 0.0,
+   "note": "Gombo"
+  },
+  {
+   "id": "sp147",
+   "date": "2025-11-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Couvercle marmite"
+  },
+  {
+   "id": "sp148",
+   "date": "2025-11-27",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Father",
+   "amt": 59.0,
+   "mv": 0.0,
+   "note": "Papa: sac"
+  },
+  {
+   "id": "sp150",
+   "date": "2025-11-27",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 18.9,
+   "mv": 0.0,
+   "note": "Darina"
+  },
+  {
+   "id": "sp151",
+   "date": "2025-11-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 35.7,
+   "mv": 0.0,
+   "note": "TIM octobre"
+  },
+  {
+   "id": "sp152",
+   "date": "2025-11-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp153",
+   "date": "2025-11-28",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Parfum"
+  },
+  {
+   "id": "sp154",
+   "date": "2025-11-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 22.0,
+   "mv": 0.0,
+   "note": "Pizza with Mel & Raissa"
+  },
+  {
+   "id": "sp155",
+   "date": "2025-11-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Transport"
+  },
+  {
+   "id": "sp156",
+   "date": "2025-11-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.34,
+   "mv": 0.0,
+   "note": "Poulet"
+  },
+  {
+   "id": "sp157",
+   "date": "2025-11-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 17.4,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp158",
+   "date": "2025-11-30",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Father",
+   "amt": 24.6,
+   "mv": 0.0,
+   "note": "Papa:accessoires voiture"
+  },
+  {
+   "id": "sp159",
+   "date": "2025-11-30",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Retrait"
+  },
+  {
+   "id": "sp160",
+   "date": "2025-12-01",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp161",
+   "date": "2025-12-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 0.55,
+   "mv": 0.0,
+   "note": "Eau"
+  },
+  {
+   "id": "sp165",
+   "date": "2025-12-01",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 46.0,
+   "mv": 0.0,
+   "note": "Giroconto"
+  },
+  {
+   "id": "sp166",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Michel: prêt achat boraccia"
+  },
+  {
+   "id": "sp167",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Restaurant"
+  },
+  {
+   "id": "sp168",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.4,
+   "mv": 0.0,
+   "note": "Utilitaire"
+  },
+  {
+   "id": "sp169",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.69,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp170",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Food haricot"
+  },
+  {
+   "id": "sp171",
+   "date": "2025-12-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.35,
+   "mv": 0.0,
+   "note": "Food:pommes"
+  },
+  {
+   "id": "sp172",
+   "date": "2025-12-03",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 131.0,
+   "mv": 0.0,
+   "note": "Buoni pasto ottobre (22)"
+  },
+  {
+   "id": "sp173",
+   "date": "2025-12-05",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Michel: remboursement borraccia"
+  },
+  {
+   "id": "sp174",
+   "date": "2025-12-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1856.31,
+   "mv": 0.0,
+   "note": "Salary November"
+  },
+  {
+   "id": "sp175",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent October"
+  },
+  {
+   "id": "sp176",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 December"
+  },
+  {
+   "id": "sp177",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Tontine 100"
+  },
+  {
+   "id": "sp179",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Subscriptions (streaming, etc.)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Abonnement amazon"
+  },
+  {
+   "id": "sp183",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp184",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 250.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp185",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Yolande parfum"
+  },
+  {
+   "id": "sp186",
+   "date": "2025-12-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Tomate"
+  },
+  {
+   "id": "sp187",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 18.0,
+   "mv": 0.0,
+   "note": "Pantalon running"
+  },
+  {
+   "id": "sp188",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 18.0,
+   "mv": 0.0,
+   "note": "Nourriture"
+  },
+  {
+   "id": "sp189",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 16.5,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp190",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 198.0,
+   "mv": 0.0,
+   "note": "Melaine: prêt"
+  },
+  {
+   "id": "sp191",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "Croissant airport"
+  },
+  {
+   "id": "sp192",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 114.5,
+   "mv": 0.0,
+   "note": "Achats December"
+  },
+  {
+   "id": "sp193",
+   "date": "2025-12-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.81,
+   "mv": 0.0,
+   "note": "Savons & Divers"
+  },
+  {
+   "id": "sp194",
+   "date": "2025-12-08",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 35.6,
+   "mv": 0.0,
+   "note": "Raissa: achats esse"
+  },
+  {
+   "id": "sp195",
+   "date": "2025-12-09",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 32.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp196",
+   "date": "2025-12-09",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 35.7,
+   "mv": 0.0,
+   "note": "TIM Novembre"
+  },
+  {
+   "id": "sp197",
+   "date": "2025-12-10",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp198",
+   "date": "2025-12-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 11.7,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp199",
+   "date": "2025-12-12",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp200",
+   "date": "2025-12-12",
+   "type": "Expense",
+   "cat": "Health",
+   "sub": "Medical consultations",
+   "amt": 139.0,
+   "mv": 0.0,
+   "note": "Soins dentaires"
+  },
+  {
+   "id": "sp201",
+   "date": "2025-12-12",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 1.7,
+   "mv": 0.0,
+   "note": "Savons de toilette"
+  },
+  {
+   "id": "sp202",
+   "date": "2025-12-06",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 7.6,
+   "mv": 0.0,
+   "note": "Ordination Abbé Colbert"
+  },
+  {
+   "id": "sp203",
+   "date": "2025-12-13",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 7.6,
+   "mv": 0.0,
+   "note": "Anguie: grattage ??"
+  },
+  {
+   "id": "sp204",
+   "date": "2025-12-13",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 29.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp205",
+   "date": "2025-12-14",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp206",
+   "date": "2025-12-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.0,
+   "mv": 0.0,
+   "note": "Riz"
+  },
+  {
+   "id": "sp207",
+   "date": "2025-12-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 13.61,
+   "mv": 0.0,
+   "note": "Soirée gelato"
+  },
+  {
+   "id": "sp208",
+   "date": "2025-12-14",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 8.1,
+   "mv": 0.0,
+   "note": "Raïssa: plantain & arachide"
+  },
+  {
+   "id": "sp209",
+   "date": "2025-12-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 75.0,
+   "mv": 0.0,
+   "note": "Raïssa : remboursement"
+  },
+  {
+   "id": "sp210",
+   "date": "2025-12-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Pizza"
+  },
+  {
+   "id": "sp211",
+   "date": "2025-12-17",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Michel: remboursement poêle"
+  },
+  {
+   "id": "sp212",
+   "date": "2025-11-24",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 61.0,
+   "mv": 0.0,
+   "note": "Elie: remboursement de 40k"
+  },
+  {
+   "id": "sp213",
+   "date": "2025-11-24",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 61.0,
+   "mv": 0.0,
+   "note": "Pamela : soutien voyage 40k"
+  },
+  {
+   "id": "sp214",
+   "date": "2025-11-07",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 107.0,
+   "mv": 0.0,
+   "note": "Elie: remboursement partiel"
+  },
+  {
+   "id": "sp215",
+   "date": "2025-11-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 107.0,
+   "mv": 0.0,
+   "note": "Achats cameroun"
+  },
+  {
+   "id": "sp216",
+   "date": "2025-12-07",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 38.2,
+   "mv": 0.0,
+   "note": "Elie: remboursement de 25"
+  },
+  {
+   "id": "sp217",
+   "date": "2025-12-17",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 38.2,
+   "mv": 0.0,
+   "note": "Marcelle: mariage 25k"
+  },
+  {
+   "id": "sp218",
+   "date": "2025-12-17",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Papier toilettes"
+  },
+  {
+   "id": "sp219",
+   "date": "2025-12-18",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Atm"
+  },
+  {
+   "id": "sp220",
+   "date": "2025-12-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.6,
+   "mv": 0.0,
+   "note": "Petit déj 18 décembre"
+  },
+  {
+   "id": "sp221",
+   "date": "2025-12-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 7.5,
+   "note": "Restau Exprivia"
+  },
+  {
+   "id": "sp222",
+   "date": "2025-12-19",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1331.55,
+   "mv": 0.0,
+   "note": "13e mois"
+  },
+  {
+   "id": "sp223",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 634.54,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp224",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Water",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Eau : spese annuale"
+  },
+  {
+   "id": "sp225",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Divine Gelato"
+  },
+  {
+   "id": "sp226",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Elie 25"
+  },
+  {
+   "id": "sp227",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Jessie 20"
+  },
+  {
+   "id": "sp228",
+   "date": "2025-12-19",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Souris mouse"
+  },
+  {
+   "id": "sp229",
+   "date": "2025-12-20",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.5,
+   "mv": 7.5,
+   "note": "Viande"
+  },
+  {
+   "id": "sp230",
+   "date": "2026-01-14",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 96.0,
+   "mv": 0.0,
+   "note": "Pull-over dolce vita"
+  },
+  {
+   "id": "sp231",
+   "date": "2025-12-22",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Blanche: Noël 2025"
+  },
+  {
+   "id": "sp232",
+   "date": "2025-12-23",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp233",
+   "date": "2025-12-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp234",
+   "date": "2025-12-26",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 29.0,
+   "mv": 0.0,
+   "note": "rubiera A/R"
+  },
+  {
+   "id": "sp235",
+   "date": "2025-12-26",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "modena A/R"
+  },
+  {
+   "id": "sp236",
+   "date": "2025-12-26",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm 24_26"
+  },
+  {
+   "id": "sp237",
+   "date": "2025-12-26",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "patricia transport"
+  },
+  {
+   "id": "sp238",
+   "date": "2025-12-26",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "Divine : 2 bouteilles d'huiles"
+  },
+  {
+   "id": "sp239",
+   "date": "2025-12-28",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Christmas gift KWEMENI LAPA"
+  },
+  {
+   "id": "sp240",
+   "date": "2025-12-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 18.19,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp241",
+   "date": "2025-12-19",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 40.0,
+   "mv": 0.0,
+   "note": "El_ninho"
+  },
+  {
+   "id": "sp242",
+   "date": "2025-12-31",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 121.5,
+   "mv": 0.0,
+   "note": "buoni pasto novembre 21"
+  },
+  {
+   "id": "sp243",
+   "date": "2025-12-29",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Leisure/Culture",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "sortie étudiant de Milan"
+  },
+  {
+   "id": "sp244",
+   "date": "2025-12-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.09,
+   "mv": 0.0,
+   "note": "vino dolce"
+  },
+  {
+   "id": "sp245",
+   "date": "2025-12-31",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 8.8,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp246",
+   "date": "2025-12-25",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "bus modena"
+  },
+  {
+   "id": "sp247",
+   "date": "2025-12-31",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 8.8,
+   "mv": 0.0,
+   "note": "vigevano A/R"
+  },
+  {
+   "id": "sp248",
+   "date": "2025-12-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 92.3,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp249",
+   "date": "2026-01-01",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Aide sociale"
+  },
+  {
+   "id": "sp250",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 12.1,
+   "mv": 0.0,
+   "note": "Repayment PayPal"
+  },
+  {
+   "id": "sp251",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp252",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Tontine 100"
+  },
+  {
+   "id": "sp253",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 130.1,
+   "mv": 0.0,
+   "note": "Marmites"
+  },
+  {
+   "id": "sp254",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Extra"
+  },
+  {
+   "id": "sp255",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 40.0,
+   "mv": 0.0,
+   "note": "Moulinex"
+  },
+  {
+   "id": "sp256",
+   "date": "2026-01-02",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 31.5,
+   "mv": 0.0,
+   "note": "Sandy: mixer"
+  },
+  {
+   "id": "sp257",
+   "date": "2026-01-03",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 31.0,
+   "mv": 0.0,
+   "note": "Maman: anniversaire"
+  },
+  {
+   "id": "sp258",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Othniel anniv"
+  },
+  {
+   "id": "sp264",
+   "date": "2026-01-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1716.03,
+   "mv": 0.0,
+   "note": "Salary December"
+  },
+  {
+   "id": "sp265",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent November"
+  },
+  {
+   "id": "sp266",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 41.2,
+   "mv": 0.0,
+   "note": "TIM décembre"
+  },
+  {
+   "id": "sp267",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 January"
+  },
+  {
+   "id": "sp268",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 394.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp269",
+   "date": "2026-01-05",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Jacquie 1er salaire"
+  },
+  {
+   "id": "sp270",
+   "date": "2026-01-06",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Cappotto"
+  },
+  {
+   "id": "sp271",
+   "date": "2026-01-06",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 36.0,
+   "mv": 0.0,
+   "note": "Bermuda"
+  },
+  {
+   "id": "sp272",
+   "date": "2026-01-06",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp273",
+   "date": "2026-01-08",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 88.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp274",
+   "date": "2026-01-08",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 36.0,
+   "mv": 0.0,
+   "note": "Electricity"
+  },
+  {
+   "id": "sp275",
+   "date": "2026-01-09",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Oceane admission école de médecine"
+  },
+  {
+   "id": "sp276",
+   "date": "2026-01-10",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Mouchoirx2"
+  },
+  {
+   "id": "sp277",
+   "date": "2026-01-10",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 1.5,
+   "mv": 0.0,
+   "note": "Serpillière"
+  },
+  {
+   "id": "sp278",
+   "date": "2026-01-10",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 34.0,
+   "mv": 0.0,
+   "note": "Glenn: anniversaire"
+  },
+  {
+   "id": "sp279",
+   "date": "2026-01-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp280",
+   "date": "2026-01-10",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Dentifrice"
+  },
+  {
+   "id": "sp281",
+   "date": "2026-01-11",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp282",
+   "date": "2026-01-11",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 58.0,
+   "mv": 0.0,
+   "note": "PR Fortune — sortie Cosi così"
+  },
+  {
+   "id": "sp283",
+   "date": "2026-01-11",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 6.6,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp284",
+   "date": "2026-01-14",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 25.5,
+   "mv": 0.0,
+   "note": "Jacquie: remboursement achats Cameroun"
+  },
+  {
+   "id": "sp285",
+   "date": "2026-01-14",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 45.5,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp286",
+   "date": "2026-01-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.25,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp287",
+   "date": "2026-01-16",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp288",
+   "date": "2026-01-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.03,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp289",
+   "date": "2026-01-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 96.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp290",
+   "date": "2026-01-18",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp291",
+   "date": "2026-01-18",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp292",
+   "date": "2026-01-21",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 752.3,
+   "mv": 0.0,
+   "note": "Melaine: complément pénalités fiscale"
+  },
+  {
+   "id": "sp293",
+   "date": "2026-01-21",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 760.0,
+   "mv": 0.0,
+   "note": "giroconto"
+  },
+  {
+   "id": "sp294",
+   "date": "2026-01-22",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp295",
+   "date": "2026-01-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 11.02,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp296",
+   "date": "2026-01-23",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Anniv Carelle Karisma Loïc"
+  },
+  {
+   "id": "sp297",
+   "date": "2026-01-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Pizza"
+  },
+  {
+   "id": "sp298",
+   "date": "2026-01-24",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp299",
+   "date": "2026-01-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 6.75,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp300",
+   "date": "2026-01-25",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 1.59,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp301",
+   "date": "2026-01-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp302",
+   "date": "2026-01-26",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp303",
+   "date": "2026-01-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp304",
+   "date": "2026-01-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp305",
+   "date": "2026-01-31",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 1.7,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp306",
+   "date": "2026-01-31",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 6.4,
+   "mv": 0.0,
+   "note": "Tansport anniv"
+  },
+  {
+   "id": "sp307",
+   "date": "2026-01-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.0,
+   "mv": 0.0,
+   "note": "Chocolat"
+  },
+  {
+   "id": "sp308",
+   "date": "2026-02-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.75,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp309",
+   "date": "2026-02-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp310",
+   "date": "2026-01-30",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp311",
+   "date": "2026-02-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp312",
+   "date": "2026-02-04",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 94.0,
+   "mv": 0.0,
+   "note": "buoni pasto décembre 16"
+  },
+  {
+   "id": "sp313",
+   "date": "2026-02-04",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 84.0,
+   "mv": 0.0,
+   "note": "Liz: phne"
+  },
+  {
+   "id": "sp314",
+   "date": "2026-02-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.47,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp315",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 95.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp316",
+   "date": "2026-02-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1721.15,
+   "mv": 0.0,
+   "note": "Salary January"
+  },
+  {
+   "id": "sp317",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent December"
+  },
+  {
+   "id": "sp318",
+   "date": "2026-02-05",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Tontine received",
+   "amt": 500.0,
+   "mv": 0.0,
+   "note": "Tontine 100"
+  },
+  {
+   "id": "sp319",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 400.0,
+   "mv": 0.0,
+   "note": "Savings:tontine 100"
+  },
+  {
+   "id": "sp320",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 February"
+  },
+  {
+   "id": "sp321",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 400.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp322",
+   "date": "2026-01-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.65,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp323",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp324",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.5,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp325",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "House perfume"
+  },
+  {
+   "id": "sp326",
+   "date": "2026-02-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp327",
+   "date": "2026-02-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 11.0,
+   "mv": 11.0,
+   "note": "Food:viande"
+  },
+  {
+   "id": "sp328",
+   "date": "2026-02-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 72.7,
+   "mv": 0.0,
+   "note": "Food mensuel"
+  },
+  {
+   "id": "sp329",
+   "date": "2026-02-08",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Savon"
+  },
+  {
+   "id": "sp330",
+   "date": "2026-02-09",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 32.64,
+   "mv": 0.0,
+   "note": "TIM janvier"
+  },
+  {
+   "id": "sp331",
+   "date": "2026-02-09",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 150.4,
+   "mv": 0.0,
+   "note": "Jacquie dépôt pays"
+  },
+  {
+   "id": "sp332",
+   "date": "2026-02-09",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp333",
+   "date": "2026-02-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp334",
+   "date": "2026-02-10",
+   "type": "Expense",
+   "cat": "Taxes & Administrative",
+   "sub": "Local taxes",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Tassa rifiuti 3"
+  },
+  {
+   "id": "sp335",
+   "date": "2026-02-10",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Darina"
+  },
+  {
+   "id": "sp336",
+   "date": "2026-02-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.65,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp337",
+   "date": "2026-02-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp338",
+   "date": "2026-02-12",
+   "type": "Expense",
+   "cat": "Health",
+   "sub": "Medical consultations",
+   "amt": 54.5,
+   "mv": 0.0,
+   "note": "Soins Dentaires"
+  },
+  {
+   "id": "sp339",
+   "date": "2026-02-13",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp340",
+   "date": "2026-02-17",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Puce maman"
+  },
+  {
+   "id": "sp341",
+   "date": "2026-02-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp342",
+   "date": "2026-02-20",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 29.0,
+   "mv": 0.0,
+   "note": "Larie: welcome"
+  },
+  {
+   "id": "sp343",
+   "date": "2026-02-20",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp344",
+   "date": "2026-02-20",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp346",
+   "date": "2026-02-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 23.0,
+   "mv": 0.0,
+   "note": "Pizza avec boris"
+  },
+  {
+   "id": "sp347",
+   "date": "2026-02-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 36.5,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp348",
+   "date": "2026-02-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.09,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp349",
+   "date": "2026-02-26",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Oriole:deuil de son époux"
+  },
+  {
+   "id": "sp350",
+   "date": "2026-02-26",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Bonus/Prime",
+   "amt": 250.0,
+   "mv": 0.0,
+   "note": "Bonus metalmeccanico"
+  },
+  {
+   "id": "sp351",
+   "date": "2026-02-26",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 232.0,
+   "mv": 0.0,
+   "note": "Phone +glass"
+  },
+  {
+   "id": "sp352",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 43.85,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp353",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 8.8,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp354",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Other_Housing",
+   "amt": 2.99,
+   "mv": 0.0,
+   "note": "Colgate"
+  },
+  {
+   "id": "sp355",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp356",
+   "date": "2026-03-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 1.05,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp358",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Claire : prestito"
+  },
+  {
+   "id": "sp359",
+   "date": "2026-02-27",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Michel achats"
+  },
+  {
+   "id": "sp360",
+   "date": "2026-03-02",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Bici"
+  },
+  {
+   "id": "sp361",
+   "date": "2026-03-15",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 March"
+  },
+  {
+   "id": "sp362",
+   "date": "2026-03-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 11.9,
+   "mv": 0.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp363",
+   "date": "2026-03-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 43.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp364",
+   "date": "2026-03-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 101.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp365",
+   "date": "2026-03-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1700.0,
+   "mv": 0.0,
+   "note": "Salary February"
+  },
+  {
+   "id": "sp366",
+   "date": "2026-03-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent January"
+  },
+  {
+   "id": "sp367",
+   "date": "2026-03-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 1.69,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp368",
+   "date": "2026-03-07",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 105.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp369",
+   "date": "2026-03-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.0,
+   "mv": 13.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp370",
+   "date": "2026-03-07",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 17.0,
+   "mv": 0.0,
+   "note": "Michel achats"
+  },
+  {
+   "id": "sp371",
+   "date": "2026-03-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.4,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp372",
+   "date": "2026-03-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.2,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp373",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp374",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Larie: credit iliad"
+  },
+  {
+   "id": "sp375",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 16.5,
+   "mv": 0.0,
+   "note": "Gabin avec Lala"
+  },
+  {
+   "id": "sp376",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp377",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 6.16,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp378",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 26.0,
+   "mv": 26.0,
+   "note": "Viande"
+  },
+  {
+   "id": "sp379",
+   "date": "2026-03-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 23.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp380",
+   "date": "2026-03-09",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 25.7,
+   "mv": 0.0,
+   "note": "TIM février"
+  },
+  {
+   "id": "sp381",
+   "date": "2026-03-09",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp382",
+   "date": "2026-03-11",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 12.2,
+   "mv": 0.0,
+   "note": "Gabin_Fortune"
+  },
+  {
+   "id": "sp383",
+   "date": "2026-03-11",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp384",
+   "date": "2026-03-11",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp385",
+   "date": "2026-03-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 17.4,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp386",
+   "date": "2026-03-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp387",
+   "date": "2026-03-12",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Larie: divers"
+  },
+  {
+   "id": "sp388",
+   "date": "2026-03-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp389",
+   "date": "2026-03-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 19.5,
+   "mv": 0.0,
+   "note": "atm carnet"
+  },
+  {
+   "id": "sp390",
+   "date": "2026-03-12",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Other_Housing",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Couverture :pressing"
+  },
+  {
+   "id": "sp391",
+   "date": "2026-03-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Restaurant hôpital"
+  },
+  {
+   "id": "sp392",
+   "date": "2026-03-13",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp393",
+   "date": "2026-03-16",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Michel achats"
+  },
+  {
+   "id": "sp394",
+   "date": "2026-03-16",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 72.0,
+   "mv": 0.0,
+   "note": "Michel remboursement"
+  },
+  {
+   "id": "sp395",
+   "date": "2026-03-13",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp396",
+   "date": "2026-03-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Pizza"
+  },
+  {
+   "id": "sp397",
+   "date": "2026-03-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp399",
+   "date": "2026-03-16",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp400",
+   "date": "2026-03-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.4,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp401",
+   "date": "2026-03-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.7,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp403",
+   "date": "2026-03-17",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Maman: coiffure"
+  },
+  {
+   "id": "sp404",
+   "date": "2026-03-17",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Sandra: Laurea"
+  },
+  {
+   "id": "sp405",
+   "date": "2026-03-17",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Sandy: anniversaire"
+  },
+  {
+   "id": "sp406",
+   "date": "2026-03-19",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 19.0,
+   "mv": 0.0,
+   "note": "Phone charger"
+  },
+  {
+   "id": "sp408",
+   "date": "2026-03-20",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp409",
+   "date": "2026-03-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Gelato"
+  },
+  {
+   "id": "sp410",
+   "date": "2026-03-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 96.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp411",
+   "date": "2026-03-22",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp412",
+   "date": "2026-03-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp413",
+   "date": "2026-03-23",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 40.0,
+   "mv": 0.0,
+   "note": "Lait de beauté"
+  },
+  {
+   "id": "sp414",
+   "date": "2026-03-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp415",
+   "date": "2026-03-23",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp416",
+   "date": "2026-03-25",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 244.0,
+   "mv": 0.0,
+   "note": "Naspi 6 jours"
+  },
+  {
+   "id": "sp417",
+   "date": "2026-03-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 22.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp418",
+   "date": "2026-03-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 135.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp419",
+   "date": "2026-03-29",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Raissa: pret"
+  },
+  {
+   "id": "sp420",
+   "date": "2026-03-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp421",
+   "date": "2026-03-31",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 116.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp422",
+   "date": "2026-04-02",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1048.0,
+   "mv": 0.0,
+   "note": "Salary TFR"
+  },
+  {
+   "id": "sp423",
+   "date": "2026-04-02",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Voyage Turin"
+  },
+  {
+   "id": "sp424",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 36.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp425",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent February"
+  },
+  {
+   "id": "sp426",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Father",
+   "amt": 15.25,
+   "mv": 0.0,
+   "note": "Papa"
+  },
+  {
+   "id": "sp427",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 15.25,
+   "mv": 0.0,
+   "note": "Lowe sacréments"
+  },
+  {
+   "id": "sp428",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Porte-monnaie"
+  },
+  {
+   "id": "sp430",
+   "date": "2026-04-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp431",
+   "date": "2026-04-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.3,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp432",
+   "date": "2026-04-07",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 112.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp433",
+   "date": "2026-04-05",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp434",
+   "date": "2026-04-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Elie"
+  },
+  {
+   "id": "sp435",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "TIM Mars"
+  },
+  {
+   "id": "sp436",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Maman: medicaments"
+  },
+  {
+   "id": "sp437",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 15.6,
+   "mv": 0.0,
+   "note": "Larie: divers"
+  },
+  {
+   "id": "sp438",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.3,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp439",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Oceane anniv"
+  },
+  {
+   "id": "sp440",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 11.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp441",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 19.5,
+   "mv": 0.0,
+   "note": "atm carnet"
+  },
+  {
+   "id": "sp442",
+   "date": "2026-04-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp443",
+   "date": "2026-04-13",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp444",
+   "date": "2026-04-13",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp445",
+   "date": "2026-04-13",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 13.68,
+   "mv": 0.0,
+   "note": "Maman: medicaments"
+  },
+  {
+   "id": "sp446",
+   "date": "2026-04-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Claire : prestito"
+  },
+  {
+   "id": "sp447",
+   "date": "2026-04-15",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 April"
+  },
+  {
+   "id": "sp448",
+   "date": "2026-04-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 4.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp449",
+   "date": "2026-04-15",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 674.0,
+   "mv": 0.0,
+   "note": "Salary inps"
+  },
+  {
+   "id": "sp450",
+   "date": "2026-04-16",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Raissa: remboursement"
+  },
+  {
+   "id": "sp451",
+   "date": "2026-04-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp452",
+   "date": "2026-04-16",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv broker"
+  },
+  {
+   "id": "sp453",
+   "date": "2026-04-16",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Rodine"
+  },
+  {
+   "id": "sp454",
+   "date": "2026-04-16",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp455",
+   "date": "2026-04-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 36.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp456",
+   "date": "2026-04-18",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp457",
+   "date": "2026-04-17",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Piscine"
+  },
+  {
+   "id": "sp458",
+   "date": "2026-04-18",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Aide en route"
+  },
+  {
+   "id": "sp459",
+   "date": "2026-04-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp460",
+   "date": "2026-04-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 14.7,
+   "mv": 0.0,
+   "note": "Poulet"
+  },
+  {
+   "id": "sp461",
+   "date": "2026-04-20",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp462",
+   "date": "2026-04-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "IEO food"
+  },
+  {
+   "id": "sp463",
+   "date": "2026-04-21",
+   "type": "Expense",
+   "cat": "Education",
+   "sub": "Learning Resources",
+   "amt": 15.04,
+   "mv": 0.0,
+   "note": "Ccnp netacad"
+  },
+  {
+   "id": "sp464",
+   "date": "2026-04-21",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Lime pied"
+  },
+  {
+   "id": "sp465",
+   "date": "2026-04-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp466",
+   "date": "2026-04-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp467",
+   "date": "2026-04-26",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp468",
+   "date": "2026-04-26",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 60.0,
+   "mv": 0.0,
+   "note": "Melaine: colis cameroun"
+  },
+  {
+   "id": "sp469",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 44.0,
+   "mv": 0.0,
+   "note": "Maman: chaussures"
+  },
+  {
+   "id": "sp470",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 63.0,
+   "mv": 0.0,
+   "note": "Gabin: Clothes"
+  },
+  {
+   "id": "sp471",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "FW Avril"
+  },
+  {
+   "id": "sp472",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "IEO food"
+  },
+  {
+   "id": "sp473",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp474",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Quete"
+  },
+  {
+   "id": "sp475",
+   "date": "2026-04-27",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp476",
+   "date": "2026-04-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp477",
+   "date": "2026-04-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "IEO food"
+  },
+  {
+   "id": "sp478",
+   "date": "2026-04-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Pizza"
+  },
+  {
+   "id": "sp479",
+   "date": "2026-04-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp480",
+   "date": "2026-04-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp481",
+   "date": "2026-04-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp482",
+   "date": "2026-04-29",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp483",
+   "date": "2026-03-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp484",
+   "date": "2026-04-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 40.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp485",
+   "date": "2026-05-02",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Stephie 1er salaire"
+  },
+  {
+   "id": "sp486",
+   "date": "2026-05-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp487",
+   "date": "2026-05-02",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp488",
+   "date": "2026-05-03",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp489",
+   "date": "2026-05-04",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp490",
+   "date": "2026-05-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp491",
+   "date": "2026-05-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 1.5,
+   "mv": 0.0,
+   "note": "IEO food"
+  },
+  {
+   "id": "sp492",
+   "date": "2026-05-04",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "atm carnet"
+  },
+  {
+   "id": "sp493",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 82.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp494",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp495",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 86.0,
+   "mv": 0.0,
+   "note": "Gabin: Clothes"
+  },
+  {
+   "id": "sp496",
+   "date": "2026-05-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1555.88,
+   "mv": 0.0,
+   "note": "Salary TFR"
+  },
+  {
+   "id": "sp497",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Rent March"
+  },
+  {
+   "id": "sp498",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 5.7,
+   "mv": 0.0,
+   "note": "Achats visite"
+  },
+  {
+   "id": "sp499",
+   "date": "2026-05-05",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 14.0,
+   "mv": 0.0,
+   "note": "Larie: sortie"
+  },
+  {
+   "id": "sp500",
+   "date": "2026-05-07",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 11.0,
+   "mv": 0.0,
+   "note": "Maman: medicaments"
+  },
+  {
+   "id": "sp501",
+   "date": "2026-05-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Food  okok"
+  },
+  {
+   "id": "sp502",
+   "date": "2026-05-07",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Darina"
+  },
+  {
+   "id": "sp503",
+   "date": "2026-05-07",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 220.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp504",
+   "date": "2026-05-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp505",
+   "date": "2026-05-08",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 42.5,
+   "mv": 0.0,
+   "note": "Voyage Modena Ravenna"
+  },
+  {
+   "id": "sp506",
+   "date": "2026-05-08",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 23.0,
+   "mv": 0.0,
+   "note": "Gabin: sous tricot"
+  },
+  {
+   "id": "sp507",
+   "date": "2026-05-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp508",
+   "date": "2026-05-10",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Gtt: mai"
+  },
+  {
+   "id": "sp509",
+   "date": "2026-05-10",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 3.6,
+   "mv": 0.0,
+   "note": "atm modena"
+  },
+  {
+   "id": "sp510",
+   "date": "2026-05-10",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp511",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 22.1,
+   "mv": 0.0,
+   "note": "Rodine: nourriture"
+  },
+  {
+   "id": "sp512",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Rodine: jeux"
+  },
+  {
+   "id": "sp513",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Rodine: biscuit"
+  },
+  {
+   "id": "sp514",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Voyage Turin"
+  },
+  {
+   "id": "sp515",
+   "date": "2026-05-11",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1224.0,
+   "mv": 0.0,
+   "note": "Naspi: avril"
+  },
+  {
+   "id": "sp516",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.0,
+   "mv": 0.0,
+   "note": "IEO food"
+  },
+  {
+   "id": "sp517",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 900.0,
+   "mv": 0.0,
+   "note": "Rent April &May"
+  },
+  {
+   "id": "sp518",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Water",
+   "amt": 88.0,
+   "mv": 0.0,
+   "note": "Eau : spese annuale"
+  },
+  {
+   "id": "sp519",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 88.0,
+   "mv": 0.0,
+   "note": "Parfum"
+  },
+  {
+   "id": "sp520",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Other_Housing",
+   "amt": 11.5,
+   "mv": 0.0,
+   "note": "Porte document"
+  },
+  {
+   "id": "sp521",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 6.6,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp522",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 May"
+  },
+  {
+   "id": "sp523",
+   "date": "2026-05-11",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Sport cus"
+  },
+  {
+   "id": "sp524",
+   "date": "2026-05-12",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 37.62,
+   "mv": 0.0,
+   "note": "Maman: medicaments"
+  },
+  {
+   "id": "sp525",
+   "date": "2026-05-13",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp526",
+   "date": "2026-05-12",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp527",
+   "date": "2026-05-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp528",
+   "date": "2026-05-12",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Clothes reparation"
+  },
+  {
+   "id": "sp529",
+   "date": "2026-05-12",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 52.6,
+   "mv": 0.0,
+   "note": "Naspi:"
+  },
+  {
+   "id": "sp530",
+   "date": "2026-05-13",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp531",
+   "date": "2026-05-14",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp532",
+   "date": "2026-05-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 12.59,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp533",
+   "date": "2026-05-14",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Pressing"
+  },
+  {
+   "id": "sp534",
+   "date": "2026-05-14",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 22.0,
+   "mv": 0.0,
+   "note": "Household peinture"
+  },
+  {
+   "id": "sp535",
+   "date": "2026-05-14",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Pile montre"
+  },
+  {
+   "id": "sp536",
+   "date": "2026-05-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Pizza"
+  },
+  {
+   "id": "sp537",
+   "date": "2026-05-16",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Voyage Turin"
+  },
+  {
+   "id": "sp538",
+   "date": "2026-05-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp539",
+   "date": "2026-05-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp540",
+   "date": "2026-05-16",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 4.4,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp541",
+   "date": "2026-05-17",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Larie: sortie"
+  },
+  {
+   "id": "sp542",
+   "date": "2026-05-18",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 130.0,
+   "mv": 0.0,
+   "note": "Rent May Turin"
+  },
+  {
+   "id": "sp543",
+   "date": "2026-05-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp544",
+   "date": "2026-05-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp545",
+   "date": "2026-05-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 2.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp546",
+   "date": "2026-05-17",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Gabin: chaussettes"
+  },
+  {
+   "id": "sp547",
+   "date": "2026-05-19",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp548",
+   "date": "2026-05-20",
+   "type": "Expense",
+   "cat": "Health",
+   "sub": "Pharmacy",
+   "amt": 5.4,
+   "mv": 0.0,
+   "note": "Burro di cacao"
+  },
+  {
+   "id": "sp549",
+   "date": "2026-05-20",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp551",
+   "date": "2026-05-20",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Voyage Turin milan"
+  },
+  {
+   "id": "sp552",
+   "date": "2026-05-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 11.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp553",
+   "date": "2026-05-26",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "FW Mai"
+  },
+  {
+   "id": "sp554",
+   "date": "2026-05-27",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Sports/Fitness",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Gabin: sport"
+  },
+  {
+   "id": "sp555",
+   "date": "2026-05-24",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 6.4,
+   "mv": 0.0,
+   "note": "Gabin avec Rodine"
+  },
+  {
+   "id": "sp556",
+   "date": "2026-05-24",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Voyage Turin"
+  },
+  {
+   "id": "sp557",
+   "date": "2026-05-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp558",
+   "date": "2026-05-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp559",
+   "date": "2026-05-27",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Giroconto"
+  },
+  {
+   "id": "sp561",
+   "date": "2026-05-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp562",
+   "date": "2026-05-28",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp563",
+   "date": "2026-05-31",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Gtt: juin"
+  },
+  {
+   "id": "sp564",
+   "date": "2026-05-30",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 135.04,
+   "mv": 0.0,
+   "note": "Gabin"
+  },
+  {
+   "id": "sp565",
+   "date": "2026-06-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp566",
+   "date": "2026-06-01",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 39.0,
+   "mv": 0.0,
+   "note": "Lait de beaute"
+  },
+  {
+   "id": "sp567",
+   "date": "2026-05-31",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Valise"
+  },
+  {
+   "id": "sp568",
+   "date": "2026-05-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 27.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp569",
+   "date": "2026-06-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 12.28,
+   "mv": 12.28,
+   "note": "Viande"
+  },
+  {
+   "id": "sp570",
+   "date": "2026-06-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 28.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp571",
+   "date": "2026-06-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 36.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp572",
+   "date": "2026-06-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp573",
+   "date": "2026-06-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp574",
+   "date": "2026-06-05",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Achat kilo"
+  },
+  {
+   "id": "sp575",
+   "date": "2026-06-03",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Giroconto"
+  },
+  {
+   "id": "sp576",
+   "date": "2026-05-30",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp577",
+   "date": "2026-05-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp578",
+   "date": "2026-05-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp579",
+   "date": "2026-06-05",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 122.0,
+   "mv": 0.0,
+   "note": "Clothes"
+  },
+  {
+   "id": "sp580",
+   "date": "2026-06-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 18.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp582",
+   "date": "2026-06-06",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 250.0,
+   "mv": 0.0,
+   "note": "Gabin"
+  },
+  {
+   "id": "sp583",
+   "date": "2026-06-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp585",
+   "date": "2026-06-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp586",
+   "date": "2026-06-08",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Clothes reparation"
+  },
+  {
+   "id": "sp587",
+   "date": "2026-06-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp588",
+   "date": "2026-06-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp589",
+   "date": "2026-06-09",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 693.57,
+   "mv": 0.0,
+   "note": "Naspi:"
+  },
+  {
+   "id": "sp590",
+   "date": "2026-06-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 15.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp591",
+   "date": "2026-06-10",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp595",
+   "date": "2026-06-11",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 250.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp596",
+   "date": "2026-06-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp597",
+   "date": "2026-06-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 11.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp598",
+   "date": "2026-06-13",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp599",
+   "date": "2026-06-15",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 799.0,
+   "mv": 0.0,
+   "note": "Salary May 2026"
+  },
+  {
+   "id": "sp600",
+   "date": "2026-06-15",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 98.63,
+   "mv": 0.0,
+   "note": "Naspi:"
+  },
+  {
+   "id": "sp601",
+   "date": "2026-06-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp602",
+   "date": "2026-06-13",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 90.2,
+   "mv": 0.0,
+   "note": "Rodine: Venaria Reale — Transport, nourriture,visite"
+  },
+  {
+   "id": "sp603",
+   "date": "2026-06-15",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp604",
+   "date": "2026-06-15",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 June"
+  },
+  {
+   "id": "sp605",
+   "date": "2026-06-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp606",
+   "date": "2026-06-15",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 33.5,
+   "mv": 0.0,
+   "note": "Lait de beaute"
+  },
+  {
+   "id": "sp607",
+   "date": "2026-06-15",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 77.5,
+   "mv": 0.0,
+   "note": "Anniversaire Arsene"
+  },
+  {
+   "id": "sp608",
+   "date": "2026-06-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.7,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp609",
+   "date": "2026-06-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp610",
+   "date": "2026-06-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp611",
+   "date": "2026-06-21",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp612",
+   "date": "2026-06-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 2.7,
+   "mv": 0.0,
+   "note": "Petit dej"
+  },
+  {
+   "id": "sp614",
+   "date": "2026-06-19",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Patrick"
+  },
+  {
+   "id": "sp615",
+   "date": "2026-06-19",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Fred"
+  },
+  {
+   "id": "sp616",
+   "date": "2026-06-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp617",
+   "date": "2026-06-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp618",
+   "date": "2026-06-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.64,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp619",
+   "date": "2026-06-19",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 17.0,
+   "mv": 0.0,
+   "note": "Voyage Turin-Milan ar"
+  },
+  {
+   "id": "sp620",
+   "date": "2026-06-20",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 6.55,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp621",
+   "date": "2026-06-20",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Maman: argent de poches"
+  },
+  {
+   "id": "sp622",
+   "date": "2026-06-20",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp623",
+   "date": "2026-06-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp624",
+   "date": "2026-06-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp625",
+   "date": "2026-06-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.65,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp626",
+   "date": "2026-06-23",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Voyage milan"
+  },
+  {
+   "id": "sp628",
+   "date": "2026-06-09",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp630",
+   "date": "2026-06-24",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Chaussure Mocassin nettoyant"
+  },
+  {
+   "id": "sp631",
+   "date": "2026-06-25",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "FW juin"
+  },
+  {
+   "id": "sp632",
+   "date": "2026-06-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 13.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp633",
+   "date": "2026-06-25",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Ami facture gérée"
+  },
+  {
+   "id": "sp634",
+   "date": "2026-06-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp635",
+   "date": "2026-06-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp636",
+   "date": "2026-06-26",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp637",
+   "date": "2026-06-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp638",
+   "date": "2026-06-27",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "Voyage Bergamo mariage"
+  },
+  {
+   "id": "sp639",
+   "date": "2026-06-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp640",
+   "date": "2026-06-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 8.5,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp641",
+   "date": "2026-06-27",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 55.0,
+   "mv": 0.0,
+   "note": "Mariage  Brondon"
+  },
+  {
+   "id": "sp642",
+   "date": "2026-06-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp643",
+   "date": "2026-06-28",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp644",
+   "date": "2026-06-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Food"
+  },
+  {
+   "id": "sp645",
+   "date": "2026-06-27",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Accommodation",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Bergamo hébergement mariage"
+  },
+  {
+   "id": "sp646",
+   "date": "2026-06-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp647",
+   "date": "2026-06-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Petit dej"
+  },
+  {
+   "id": "sp648",
+   "date": "2026-06-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp649",
+   "date": "2026-06-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.65,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp650",
+   "date": "2026-07-01",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp651",
+   "date": "2026-07-01",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Gtt: juillet"
+  },
+  {
+   "id": "sp652",
+   "date": "2026-07-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp653",
+   "date": "2026-07-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp654",
+   "date": "2026-07-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp655",
+   "date": "2026-06-04",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 80.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp656",
+   "date": "2026-07-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp657",
+   "date": "2026-07-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp658",
+   "date": "2026-07-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp659",
+   "date": "2026-07-04",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 300.0,
+   "mv": 0.0,
+   "note": "Rent June Turin"
+  },
+  {
+   "id": "sp660",
+   "date": "2026-07-04",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 168.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp661",
+   "date": "2026-07-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 22.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp662",
+   "date": "2026-07-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp663",
+   "date": "2026-07-06",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp664",
+   "date": "2026-07-05",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 65.0,
+   "mv": 0.0,
+   "note": "Mariage Divin"
+  },
+  {
+   "id": "sp665",
+   "date": "2026-07-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 40.0,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp666",
+   "date": "2026-07-05",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Elie regalo lavoro"
+  },
+  {
+   "id": "sp667",
+   "date": "2026-07-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp668",
+   "date": "2026-07-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp669",
+   "date": "2026-07-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp670",
+   "date": "2026-07-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp671",
+   "date": "2026-07-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 12.5,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp672",
+   "date": "2026-07-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp673",
+   "date": "2026-07-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.3,
+   "mv": 0.0,
+   "note": "Fruits"
+  },
+  {
+   "id": "sp674",
+   "date": "2026-07-10",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Pinta"
+  },
+  {
+   "id": "sp675",
+   "date": "2026-07-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp676",
+   "date": "2026-07-10",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp677",
+   "date": "2026-07-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp678",
+   "date": "2026-07-11",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp679",
+   "date": "2026-07-12",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 15.16,
+   "mv": 0.0,
+   "note": "Melaine: salaka cdi"
+  },
+  {
+   "id": "sp680",
+   "date": "2026-07-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 17.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp681",
+   "date": "2026-07-13",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1727.0,
+   "mv": 0.0,
+   "note": "Salary June 2026"
+  },
+  {
+   "id": "sp682",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 June"
+  },
+  {
+   "id": "sp683",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Adjustment",
+   "sub": "Unidentified expense",
+   "amt": 17.14,
+   "mv": 0.0,
+   "note": "Unidentified"
+  },
+  {
+   "id": "sp684",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Siblings",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Chiara : Regalo"
+  },
+  {
+   "id": "sp685",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.12,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp686",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.0,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp687",
+   "date": "2026-07-13",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp688",
+   "date": "2026-07-14",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 55.89,
+   "mv": 0.0,
+   "note": "Naspi:"
+  },
+  {
+   "id": "sp689",
+   "date": "2026-07-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp690",
+   "date": "2026-07-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp691",
+   "date": "2026-07-15",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.21,
+   "mv": 0.0,
+   "note": "Maa Sophie"
+  },
+  {
+   "id": "sp692",
+   "date": "2026-07-15",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 700.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp693",
+   "date": "2026-07-16",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Friends (help)",
+   "amt": 45.0,
+   "mv": 0.0,
+   "note": "Franck: aide obsèques de son papa"
+  },
+  {
+   "id": "sp694",
+   "date": "2026-07-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.2,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp695",
+   "date": "2026-07-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp696",
+   "date": "2026-07-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 11.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp697",
+   "date": "2026-07-17",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "atm carnet"
+  },
+  {
+   "id": "sp698",
+   "date": "2026-07-17",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Social: rapatriement"
+  },
+  {
+   "id": "sp699",
+   "date": "2026-07-18",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 19.0,
+   "mv": 0.0,
+   "note": "TIM disactivation"
+  },
+  {
+   "id": "sp700",
+   "date": "2026-07-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 31.0,
+   "mv": 0.0,
+   "note": "Food  milan"
+  },
+  {
+   "id": "sp701",
+   "date": "2026-07-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 31.0,
+   "mv": 0.0,
+   "note": "Food  milan"
+  },
+  {
+   "id": "sp702",
+   "date": "2026-07-20",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp703",
+   "date": "2026-07-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp704",
+   "date": "2026-07-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Birthday with Divin"
+  },
+  {
+   "id": "sp705",
+   "date": "2026-07-19",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Maman: argent de poches"
+  },
+  {
+   "id": "sp706",
+   "date": "2026-07-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp707",
+   "date": "2026-07-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 2.3,
+   "mv": 0.0,
+   "note": "Petit dej"
+  },
+  {
+   "id": "sp708",
+   "date": "2026-07-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.3,
+   "mv": 0.0,
+   "note": "Fruits"
+  },
+  {
+   "id": "sp709",
+   "date": "2026-07-23",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp710",
+   "date": "2026-07-24",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 77.5,
+   "mv": 0.0,
+   "note": "Eliette"
+  },
+  {
+   "id": "sp711",
+   "date": "2026-07-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp712",
+   "date": "2026-07-24",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp713",
+   "date": "2026-07-26",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Accommodation",
+   "amt": 16.7,
+   "mv": 0.0,
+   "note": "Novara A/R"
+  },
+  {
+   "id": "sp714",
+   "date": "2026-07-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 23.0,
+   "mv": 0.0,
+   "note": "Restaurant"
+  },
+  {
+   "id": "sp715",
+   "date": "2026-07-27",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 22.0,
+   "mv": 0.0,
+   "note": "Restaurant amis: alex, tressy"
+  },
+  {
+   "id": "sp716",
+   "date": "2026-07-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp717",
+   "date": "2026-07-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 21.0,
+   "mv": 0.0,
+   "note": "FW recesso"
+  },
+  {
+   "id": "sp718",
+   "date": "2026-07-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp719",
+   "date": "2026-07-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp720",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp721",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp722",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp723",
+   "date": "2026-07-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp724",
+   "date": "2026-07-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp725",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 13.5,
+   "mv": 0.0,
+   "note": "Restaurant"
+  },
+  {
+   "id": "sp726",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 13.5,
+   "mv": 0.0,
+   "note": "Restaurant Alex"
+  },
+  {
+   "id": "sp727",
+   "date": "2026-07-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Gelato"
+  },
+  {
+   "id": "sp728",
+   "date": "2026-07-31",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 6.5,
+   "mv": 0.0,
+   "note": "Gelato grace Yvana"
+  },
+  {
+   "id": "sp729",
+   "date": "2026-08-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp730",
+   "date": "2026-08-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp731",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp732",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Lait de toilette"
+  },
+  {
+   "id": "sp733",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 83.0,
+   "mv": 0.0,
+   "note": "Eliette"
+  },
+  {
+   "id": "sp734",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Gtt: août"
+  },
+  {
+   "id": "sp735",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 173.0,
+   "mv": 0.0,
+   "note": "Alex"
+  },
+  {
+   "id": "sp736",
+   "date": "2026-07-30",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Electricity",
+   "amt": 58.0,
+   "mv": 0.0,
+   "note": "Lumière"
+  },
+  {
+   "id": "sp737",
+   "date": "2026-08-02",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 70.0,
+   "mv": 0.0,
+   "note": "Othniel pret"
+  },
+  {
+   "id": "sp738",
+   "date": "2026-07-29",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Extended family",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Jessie 20 birthday"
+  },
+  {
+   "id": "sp739",
+   "date": "2026-08-03",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 300.0,
+   "mv": 0.0,
+   "note": "Rent July Turin"
+  },
+  {
+   "id": "sp740",
+   "date": "2026-08-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp741",
+   "date": "2026-08-03",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Aide sociale"
+  },
+  {
+   "id": "sp742",
+   "date": "2026-08-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 13.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp743",
+   "date": "2026-08-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 184.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp744",
+   "date": "2026-08-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp745",
+   "date": "2026-08-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp746",
+   "date": "2026-08-06",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Gelato Astrid"
+  },
+  {
+   "id": "sp747",
+   "date": "2026-08-07",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1803.0,
+   "mv": 0.0,
+   "note": "Salary July 2026"
+  },
+  {
+   "id": "sp748",
+   "date": "2026-07-29",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 1490.0,
+   "mv": 0.0,
+   "note": "Maralla rimborso"
+  },
+  {
+   "id": "sp749",
+   "date": "2026-08-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 2.5,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp750",
+   "date": "2026-08-07",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Expédition valise du canada"
+  },
+  {
+   "id": "sp751",
+   "date": "2026-08-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp752",
+   "date": "2026-08-07",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 aout"
+  },
+  {
+   "id": "sp753",
+   "date": "2026-08-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp754",
+   "date": "2026-08-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 125.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp755",
+   "date": "2026-08-10",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 500.0,
+   "mv": 0.0,
+   "note": "Alex prêt caution"
+  },
+  {
+   "id": "sp756",
+   "date": "2026-08-10",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp757",
+   "date": "2026-07-30",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 327.89,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp758",
+   "date": "2026-08-10",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp759",
+   "date": "2026-08-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 8.3,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp760",
+   "date": "2026-08-11",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 16.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp761",
+   "date": "2026-08-11",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 550.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp762",
+   "date": "2026-08-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp763",
+   "date": "2026-08-12",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "anniv Djenie"
+  },
+  {
+   "id": "sp764",
+   "date": "2026-08-14",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Anguie: prêt"
+  },
+  {
+   "id": "sp765",
+   "date": "2026-08-14",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 35.0,
+   "mv": 0.0,
+   "note": "Voyage Ferrara"
+  },
+  {
+   "id": "sp766",
+   "date": "2026-08-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp767",
+   "date": "2026-08-15",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Furniture & Equipment",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Alex moulinex"
+  },
+  {
+   "id": "sp768",
+   "date": "2026-08-16",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Tourism activities",
+   "amt": 61.0,
+   "mv": 0.0,
+   "note": "Ferrara: nutrition"
+  },
+  {
+   "id": "sp769",
+   "date": "2026-08-16",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 100.0,
+   "mv": 0.0,
+   "note": "Salaka ferrara — Jules, Tene,..."
+  },
+  {
+   "id": "sp770",
+   "date": "2026-08-17",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "bus tickets"
+  },
+  {
+   "id": "sp771",
+   "date": "2026-08-17",
+   "type": "Expense",
+   "cat": "Taxes & Administrative",
+   "sub": "Administrative Fees",
+   "amt": 79.0,
+   "mv": 0.0,
+   "note": "Timbres fiscaux et docs permis de séjour"
+  },
+  {
+   "id": "sp772",
+   "date": "2026-08-18",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Sac a dos"
+  },
+  {
+   "id": "sp773",
+   "date": "2026-08-18",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Other_donation",
+   "amt": 15.12,
+   "mv": 0.0,
+   "note": "Carole aide au bb"
+  },
+  {
+   "id": "sp774",
+   "date": "2026-08-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp775",
+   "date": "2026-08-18",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 38.0,
+   "mv": 0.0,
+   "note": "Parfum"
+  },
+  {
+   "id": "sp776",
+   "date": "2026-08-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 4.17,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp777",
+   "date": "2026-08-19",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp778",
+   "date": "2026-08-19",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 7.7,
+   "mv": 0.0,
+   "note": "Othniel pret"
+  },
+  {
+   "id": "sp779",
+   "date": "2026-08-20",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp780",
+   "date": "2026-08-20",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Divine Regalo"
+  },
+  {
+   "id": "sp781",
+   "date": "2026-08-21",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Elie Fondjie"
+  },
+  {
+   "id": "sp782",
+   "date": "2026-08-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp783",
+   "date": "2026-08-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp786",
+   "date": "2026-08-22",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 2.2,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp787",
+   "date": "2026-08-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp788",
+   "date": "2026-08-22",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp789",
+   "date": "2026-08-22",
+   "type": "Expense",
+   "cat": "Taxes & Administrative",
+   "sub": "Administrative Fees",
+   "amt": 180.0,
+   "mv": 0.0,
+   "note": "Timbres fiscaux et frais permis de séjour"
+  },
+  {
+   "id": "sp790",
+   "date": "2026-08-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp792",
+   "date": "2026-08-24",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 17.0,
+   "mv": 0.0,
+   "note": "Eliette"
+  },
+  {
+   "id": "sp793",
+   "date": "2026-08-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp794",
+   "date": "2026-08-25",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Ivrea(anniversaire Isabelle)"
+  },
+  {
+   "id": "sp795",
+   "date": "2026-08-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 15.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp796",
+   "date": "2026-08-25",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Grâce"
+  },
+  {
+   "id": "sp797",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 17.0,
+   "mv": 0.0,
+   "note": "Eliette"
+  },
+  {
+   "id": "sp798",
+   "date": "2026-08-26",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 739.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp799",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 15.6,
+   "mv": 0.0,
+   "note": "Eliette transport Parma"
+  },
+  {
+   "id": "sp800",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 14.8,
+   "mv": 0.0,
+   "note": "Rodine transport edisu"
+  },
+  {
+   "id": "sp801",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 3.5,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp802",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 28.6,
+   "mv": 24.0,
+   "note": "food"
+  },
+  {
+   "id": "sp803",
+   "date": "2026-08-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 24.0,
+   "mv": 24.0,
+   "note": "food"
+  },
+  {
+   "id": "sp804",
+   "date": "2026-08-27",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp805",
+   "date": "2026-08-27",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp806",
+   "date": "2026-08-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.5,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp807",
+   "date": "2026-08-29",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 473.35,
+   "mv": 0.0,
+   "note": "Melaine: billet côte D'ivoire"
+  },
+  {
+   "id": "sp808",
+   "date": "2026-09-01",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 639.0,
+   "mv": 0.0,
+   "note": "Melaine: billet Abidjan Milan Douala"
+  },
+  {
+   "id": "sp809",
+   "date": "2026-08-31",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp810",
+   "date": "2026-09-01",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Taxi&Ride sharing",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Monopattino"
+  },
+  {
+   "id": "sp811",
+   "date": "2026-09-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp812",
+   "date": "2026-09-01",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 104.0,
+   "mv": 0.0,
+   "note": "Gtt: annuel 1/3"
+  },
+  {
+   "id": "sp813",
+   "date": "2026-09-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp814",
+   "date": "2026-09-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp815",
+   "date": "2026-09-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 7.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp816",
+   "date": "2026-09-03",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 168.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp817",
+   "date": "2026-09-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 32.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp818",
+   "date": "2026-09-03",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 61.0,
+   "mv": 0.0,
+   "note": "Clothes"
+  },
+  {
+   "id": "sp819",
+   "date": "2026-09-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp820",
+   "date": "2026-09-04",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Family",
+   "amt": 15.23,
+   "mv": 0.0,
+   "note": "Pam Salaka"
+  },
+  {
+   "id": "sp821",
+   "date": "2026-09-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.0,
+   "mv": 24.0,
+   "note": "food"
+  },
+  {
+   "id": "sp822",
+   "date": "2026-09-04",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Savon"
+  },
+  {
+   "id": "sp823",
+   "date": "2026-09-05",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 36.0,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp824",
+   "date": "2026-09-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp825",
+   "date": "2026-09-06",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Coiffure"
+  },
+  {
+   "id": "sp826",
+   "date": "2026-09-06",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 7.5,
+   "mv": 0.0,
+   "note": "Photo 4x4"
+  },
+  {
+   "id": "sp827",
+   "date": "2026-09-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp828",
+   "date": "2026-09-07",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp829",
+   "date": "2026-09-07",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp830",
+   "date": "2026-09-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 7.05,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp831",
+   "date": "2026-09-08",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp832",
+   "date": "2026-09-08",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 19.0,
+   "mv": 0.0,
+   "note": "Vydale bday"
+  },
+  {
+   "id": "sp834",
+   "date": "2026-09-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp835",
+   "date": "2026-09-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp836",
+   "date": "2026-09-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp837",
+   "date": "2026-09-10",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1798.0,
+   "mv": 0.0,
+   "note": "Salary August 2026"
+  },
+  {
+   "id": "sp839",
+   "date": "2026-09-10",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200 septembre"
+  },
+  {
+   "id": "sp840",
+   "date": "2026-09-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp841",
+   "date": "2026-09-11",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp842",
+   "date": "2026-09-11",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp843",
+   "date": "2026-09-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp844",
+   "date": "2026-09-11",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp845",
+   "date": "2026-09-12",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Family",
+   "amt": 15.15,
+   "mv": 0.0,
+   "note": "Wendy examen"
+  },
+  {
+   "id": "sp846",
+   "date": "2026-09-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "food restau"
+  },
+  {
+   "id": "sp847",
+   "date": "2026-09-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.2,
+   "mv": 0.0,
+   "note": "food restau"
+  },
+  {
+   "id": "sp849",
+   "date": "2026-09-04",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp850",
+   "date": "2026-09-09",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp851",
+   "date": "2026-09-03",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 217.94,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp852",
+   "date": "2026-09-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp853",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Beauty & Grooming",
+   "amt": 57.0,
+   "mv": 0.0,
+   "note": "Parfum"
+  },
+  {
+   "id": "sp854",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 21.5,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp855",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Gas",
+   "amt": 88.5,
+   "mv": 0.0,
+   "note": "Gaz"
+  },
+  {
+   "id": "sp856",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 19.1,
+   "mv": 0.0,
+   "note": "Raissa: restau"
+  },
+  {
+   "id": "sp857",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 19.1,
+   "mv": 0.0,
+   "note": "restau"
+  },
+  {
+   "id": "sp858",
+   "date": "2026-09-13",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 230.0,
+   "mv": 0.0,
+   "note": "Rent August Turin"
+  },
+  {
+   "id": "sp859",
+   "date": "2026-09-14",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Other_perso",
+   "amt": 9.5,
+   "mv": 0.0,
+   "note": "Photo 4x4"
+  },
+  {
+   "id": "sp860",
+   "date": "2026-09-14",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Family",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "KWEMENI LAPA"
+  },
+  {
+   "id": "sp861",
+   "date": "2026-09-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp862",
+   "date": "2026-09-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp863",
+   "date": "2026-09-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 450.0,
+   "mv": 0.0,
+   "note": "Elie Fondjie"
+  },
+  {
+   "id": "sp864",
+   "date": "2026-09-15",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 250.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp865",
+   "date": "2026-09-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 27.0,
+   "mv": 24.0,
+   "note": "food"
+  },
+  {
+   "id": "sp866",
+   "date": "2026-09-15",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Family",
+   "amt": 35.46,
+   "mv": 0.0,
+   "note": "Mekeu LAPA"
+  },
+  {
+   "id": "sp867",
+   "date": "2026-09-16",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Friends (help)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Merveille deuil"
+  },
+  {
+   "id": "sp868",
+   "date": "2026-09-17",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 15.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp869",
+   "date": "2026-09-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp870",
+   "date": "2026-09-18",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Grâce"
+  },
+  {
+   "id": "sp871",
+   "date": "2026-09-19",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Ticket",
+   "amt": 6.1,
+   "mv": 0.0,
+   "note": "atm"
+  },
+  {
+   "id": "sp872",
+   "date": "2026-09-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 32.0,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp873",
+   "date": "2026-09-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp874",
+   "date": "2026-09-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp875",
+   "date": "2026-09-22",
+   "type": "Expense",
+   "cat": "Personal",
+   "sub": "Clothing",
+   "amt": 14.0,
+   "mv": 0.0,
+   "note": "Retouche habits"
+  },
+  {
+   "id": "sp876",
+   "date": "2026-09-24",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp877",
+   "date": "2026-09-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 18.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp878",
+   "date": "2026-09-25",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 18.0,
+   "mv": 0.0,
+   "note": "food restau"
+  },
+  {
+   "id": "sp879",
+   "date": "2026-09-26",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 37.0,
+   "mv": 8.0,
+   "note": "food"
+  },
+  {
+   "id": "sp880",
+   "date": "2026-09-24",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 20.0,
+   "mv": 0.0,
+   "note": "Grâce & luna slowfood"
+  },
+  {
+   "id": "sp881",
+   "date": "2026-09-23",
+   "type": "Expense",
+   "cat": "Travel",
+   "sub": "Travel transport",
+   "amt": 19.0,
+   "mv": 0.0,
+   "note": "Voyage milan ar"
+  },
+  {
+   "id": "sp882",
+   "date": "2026-09-28",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp883",
+   "date": "2026-09-28",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Larie: cahier"
+  },
+  {
+   "id": "sp884",
+   "date": "2026-09-28",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp885",
+   "date": "2026-09-29",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp886",
+   "date": "2026-09-30",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp887",
+   "date": "2026-10-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp888",
+   "date": "2026-09-30",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Dating",
+   "amt": 29.0,
+   "mv": 0.0,
+   "note": "Rodine pizza"
+  },
+  {
+   "id": "sp889",
+   "date": "2026-09-30",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Yolande spid"
+  },
+  {
+   "id": "sp890",
+   "date": "2026-10-01",
+   "type": "Expense",
+   "cat": "Transport",
+   "sub": "Public Transport Subscription",
+   "amt": 103.5,
+   "mv": 0.0,
+   "note": "Gtt: annuel 2/3"
+  },
+  {
+   "id": "sp891",
+   "date": "2026-09-30",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 150.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp892",
+   "date": "2026-09-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 41.0,
+   "mv": 0.0,
+   "note": "Anguie: achats cameroun"
+  },
+  {
+   "id": "sp893",
+   "date": "2026-10-01",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 1.3,
+   "mv": 0.0,
+   "note": "Snack"
+  },
+  {
+   "id": "sp894",
+   "date": "2026-10-02",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 3.3,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp895",
+   "date": "2026-10-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp896",
+   "date": "2026-10-02",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Coffee&Snack",
+   "amt": 4.0,
+   "mv": 0.0,
+   "note": "Cafe"
+  },
+  {
+   "id": "sp897",
+   "date": "2026-10-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 46.0,
+   "mv": 40.0,
+   "note": "food"
+  },
+  {
+   "id": "sp898",
+   "date": "2026-10-05",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp899",
+   "date": "2026-10-03",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "restau avec Divin"
+  },
+  {
+   "id": "sp900",
+   "date": "2026-10-04",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "Larie: turin"
+  },
+  {
+   "id": "sp901",
+   "date": "2026-10-04",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 21.0,
+   "mv": 0.0,
+   "note": "restau avec Larie"
+  },
+  {
+   "id": "sp902",
+   "date": "2026-10-04",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 70.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp903",
+   "date": "2026-10-01",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Michel remboursement"
+  },
+  {
+   "id": "sp904",
+   "date": "2026-10-05",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Meal vouchers",
+   "amt": 168.0,
+   "mv": 0.0,
+   "note": "buoni pasto"
+  },
+  {
+   "id": "sp905",
+   "date": "2026-10-06",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp906",
+   "date": "2026-10-08",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 25.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp907",
+   "date": "2026-10-08",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 56.0,
+   "mv": 0.0,
+   "note": "Eliette achats France"
+  },
+  {
+   "id": "sp908",
+   "date": "2026-10-09",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Loan return",
+   "amt": 80.0,
+   "mv": 0.0,
+   "note": "Othniel pret"
+  },
+  {
+   "id": "sp909",
+   "date": "2026-10-08",
+   "type": "Income",
+   "cat": "Saving Withdrawal",
+   "sub": "Saving Withdrawal",
+   "amt": 50.0,
+   "mv": 0.0,
+   "note": "Retrait épargne"
+  },
+  {
+   "id": "sp910",
+   "date": "2026-10-09",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 80.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp911",
+   "date": "2026-10-09",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 21.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp912",
+   "date": "2026-10-10",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 28.63,
+   "mv": 16.0,
+   "note": "food"
+  },
+  {
+   "id": "sp913",
+   "date": "2026-10-12",
+   "type": "Expense",
+   "cat": "Donations & Help",
+   "sub": "Mother",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Maman: credit"
+  },
+  {
+   "id": "sp914",
+   "date": "2026-10-12",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Alex Reddito cousine"
+  },
+  {
+   "id": "sp915",
+   "date": "2026-10-12",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp916",
+   "date": "2026-10-12",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Tontine received",
+   "amt": 500.0,
+   "mv": 0.0,
+   "note": "Tontine 200"
+  },
+  {
+   "id": "sp917",
+   "date": "2026-10-12",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 500.0,
+   "mv": 0.0,
+   "note": "Savings tontine 200"
+  },
+  {
+   "id": "sp918",
+   "date": "2026-10-13",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Other income",
+   "amt": 175.0,
+   "mv": 0.0,
+   "note": "730-2025"
+  },
+  {
+   "id": "sp919",
+   "date": "2026-10-13",
+   "type": "Income",
+   "cat": "Income",
+   "sub": "Salary",
+   "amt": 1787.0,
+   "mv": 0.0,
+   "note": "Salary September 2026"
+  },
+  {
+   "id": "sp920",
+   "date": "2026-10-13",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 800.0,
+   "mv": 0.0,
+   "note": "Savings"
+  },
+  {
+   "id": "sp921",
+   "date": "2026-10-14",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 12.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp922",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 7.47,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp923",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 1000.0,
+   "mv": 0.0,
+   "note": "Savings tontine 200"
+  },
+  {
+   "id": "sp924",
+   "date": "2026-10-15",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Tontine received",
+   "amt": 1000.0,
+   "mv": 0.0,
+   "note": "Tontine 200"
+  },
+  {
+   "id": "sp925",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 9.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp926",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Tontine paid",
+   "amt": 200.0,
+   "mv": 0.0,
+   "note": "Tontine 200"
+  },
+  {
+   "id": "sp927",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Education",
+   "sub": "Certifications",
+   "amt": 162.0,
+   "mv": 0.0,
+   "note": "Examen HCIP Datacom"
+  },
+  {
+   "id": "sp928",
+   "date": "2026-10-15",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Rent",
+   "amt": 230.0,
+   "mv": 0.0,
+   "note": "Rent septembre Turin"
+  },
+  {
+   "id": "sp929",
+   "date": "2026-10-18",
+   "type": "Expense",
+   "cat": "Savings & Investments",
+   "sub": "Savings",
+   "amt": 400.0,
+   "mv": 0.0,
+   "note": "Savings tontine 200"
+  },
+  {
+   "id": "sp930",
+   "date": "2026-10-18",
+   "type": "Income",
+   "cat": "Loan_Income",
+   "sub": "Tontine received",
+   "amt": 400.0,
+   "mv": 0.0,
+   "note": "Tontine 200"
+  },
+  {
+   "id": "sp931",
+   "date": "2026-10-16",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp932",
+   "date": "2026-10-18",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 73.0,
+   "mv": 64.0,
+   "note": "food"
+  },
+  {
+   "id": "sp933",
+   "date": "2026-10-17",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Household supplies",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Household"
+  },
+  {
+   "id": "sp934",
+   "date": "2026-10-17",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 15.0,
+   "mv": 0.0,
+   "note": "Grâce"
+  },
+  {
+   "id": "sp935",
+   "date": "2026-10-19",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 6.0,
+   "mv": 0.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp936",
+   "date": "2026-10-19",
+   "type": "Expense",
+   "cat": "Loan_Expense",
+   "sub": "Money Lent",
+   "amt": 94.3,
+   "mv": 0.0,
+   "note": "Eliette achats France Herboristerie 3"
+  },
+  {
+   "id": "sp937",
+   "date": "2026-10-19",
+   "type": "Expense",
+   "cat": "Housing",
+   "sub": "Internet/Phone",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "Crédit very mobile"
+  },
+  {
+   "id": "sp938",
+   "date": "2026-10-19",
+   "type": "Expense",
+   "cat": "Social&Dating",
+   "sub": "Other_Social",
+   "amt": 30.0,
+   "mv": 0.0,
+   "note": "Larie: turin transport"
+  },
+  {
+   "id": "sp939",
+   "date": "2026-10-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 25.0,
+   "mv": 9.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp940",
+   "date": "2026-10-21",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Groceries",
+   "amt": 5.0,
+   "mv": 0.0,
+   "note": "food"
+  },
+  {
+   "id": "sp941",
+   "date": "2026-10-22",
+   "type": "Expense",
+   "cat": "Food",
+   "sub": "Restaurants/Outings",
+   "amt": 10.0,
+   "mv": 8.0,
+   "note": "Bbbell food"
+  },
+  {
+   "id": "sp942",
+   "date": "2026-10-23",
+   "type": "Expense",
+   "cat": "Gifts",
+   "sub": "Friends (gift)",
+   "amt": 10.0,
+   "mv": 0.0,
+   "note": "Alex pizza"
+  }
+ ]
+}
